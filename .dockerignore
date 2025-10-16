@@ -1,0 +1,10 @@
+
+# Ignore build output
+cache/
+output/
+utils/__pycache__
+Notebooks/
+
+# Ignore notebooks
+*.ipynb
+

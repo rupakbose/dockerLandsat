@@ -1,0 +1,13 @@
+{
+          "motorway":        {"color": "red",        "ls": "-",  "lw": 2.0},
+          "motorway_link":   {"color": "red",        "ls": "--", "lw": 1.0},
+          "trunk":           {"color": "darkorange", "ls": "-",  "lw": 1.8},
+          "trunk_link":      {"color": "darkorange", "ls": "--", "lw": 1.0},
+          "primary":         {"color": "yellow",     "ls": "-",  "lw": 1.6},
+          "primary_link":    {"color": "gold",       "ls": "--", "lw": 1.0},
+          "secondary":       {"color": "green",      "ls": "--", "lw": 1.4},
+          "secondary_link":  {"color": "green",      "ls": ":",  "lw": 1.0},
+          "tertiary":        {"color": "blue",       "ls": ":",  "lw": 1.2},
+          "tertiary_link":   {"color": "navy",       "ls": ":",  "lw": 1.0},
+          "other":           {"color": "magenta",       "ls": "-",  "lw": 0.5}
+      }

@@ -1,0 +1,15 @@
+center: [37.760459445677206, -122.44611853219665]
+Width: 0.1
+Height: 0.1
+OutputDir: ./output
+TemporaryDir: ./output/rgb_tiffs
+catelogURL: https://planetarycomputer.microsoft.com/api/stac/v1
+Collection: landsat-c2-l2
+
+CRS: EPSG:4326
+Bands: ["red", "green", "blue"] # B4, B3, B2
+DateRange:
+  Start: "2020-01-01"
+  End: "2020-12-31"
+CloudCover: 10
+MaxResults: 10
